@@ -1,0 +1,4 @@
+node_modules/
+pdf2md-saida/
+*.pdf
+*.log

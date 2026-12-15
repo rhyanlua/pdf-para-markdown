@@ -1,0 +1,13 @@
+{
+  "name": "pdf-para-markdown",
+  "owner": {
+    "name": "rhyanlua"
+  },
+  "plugins": [
+    {
+      "name": "pdf-para-markdown",
+      "source": "./",
+      "description": "Converte PDF em Markdown localmente, sem gastar tokens com o conteúdo do arquivo."
+    }
+  ]
+}
